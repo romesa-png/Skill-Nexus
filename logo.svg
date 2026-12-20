@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40" width="80" height="40" role="img" aria-label="Skill Nexus logo">
+  <defs>
+    <linearGradient id="colour" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A08FFF"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <path d="M 10 20 C 10 5, 30 5, 40 20 C 50 35, 70 35, 70 20
+           C 70 5, 50 5, 40 20 C 30 35, 10 35, 10 20 Z"
+        fill="none" stroke="url(#colour)" stroke-width="6" stroke-linecap="round"/>
+</svg>
